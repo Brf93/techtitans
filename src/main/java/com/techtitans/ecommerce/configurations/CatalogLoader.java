@@ -35,6 +35,8 @@ public class CatalogLoader implements CommandLineRunner {
         List<Product> products = new ArrayList<>();
         try (InputStream json = new ClassPathResource("data/products.json").getInputStream()) {
             for (JsonNode item : objectMapper.readTree(json)) {
+                List<String> images = new ArrayList<>();
+                item.get("images").forEach(image -> images.add(image.asText()));
                 products.add(new Product(
                         item.get("name").asText(),
                         item.get("price").asDouble(),
@@ -44,7 +46,7 @@ public class CatalogLoader implements CommandLineRunner {
                         item.get("brand").asText(),
                         new HashSet<>(List.of(item.get("category").asText())),
                         ProductType.valueOf(item.get("type").asText()),
-                        new ArrayList<>(List.of(item.get("image").asText()))));
+                        images));
             }
         }
         productRepository.saveAll(products);

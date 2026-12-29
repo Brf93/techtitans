@@ -1,332 +1,343 @@
 [
   {
-    "name": "Nova K1 Mechanical Keyboard",
-    "price": 74.99,
+    "name": "Mars Gaming MK6 Keyboard",
+    "price": 49.99,
     "code": "KB-001",
     "description": "Backlit: RGB - Color: Black - Wireless: No",
     "stock": 24,
-    "brand": "Nova",
+    "brand": "Mars Gaming",
     "type": "KEYBOARD",
     "category": "Keyboard",
-    "image": "/web/images/products/keyboard.svg"
+    "images": [
+      "/web/images/products/mars-gaming-mk6.jpg"
+    ]
   },
   {
-    "name": "Nova K1 Mini 60% Keyboard",
-    "price": 59.99,
+    "name": "Logitech G512 X 98 Keyboard",
+    "price": 179.99,
     "code": "KB-002",
-    "description": "Backlit: RGB - Color: White - Wireless: Yes",
-    "stock": 18,
-    "brand": "Nova",
-    "type": "KEYBOARD",
-    "category": "Keyboard",
-    "image": "/web/images/products/keyboard.svg"
-  },
-  {
-    "name": "Orbit Type Pro Keyboard",
-    "price": 99.99,
-    "code": "KB-003",
-    "description": "Backlit: White - Color: Gray - Wireless: Yes",
+    "description": "Backlit: RGB - Color: White - Wireless: No",
     "stock": 12,
-    "brand": "Orbit",
+    "brand": "Logitech",
     "type": "KEYBOARD",
     "category": "Keyboard",
-    "image": "/web/images/products/keyboard.svg"
+    "images": [
+      "/web/images/products/logitech-g512-x-98.jpg"
+    ]
   },
   {
-    "name": "Volt Office Keyboard",
-    "price": 24.99,
-    "code": "KB-004",
-    "description": "Backlit: No - Color: Black - Wireless: No",
-    "stock": 60,
-    "brand": "Volt",
-    "type": "KEYBOARD",
-    "category": "Keyboard",
-    "image": "/web/images/products/keyboard.svg"
-  },
-  {
-    "name": "Vertex G60 8GB Graphics Card",
-    "price": 319.99,
-    "code": "GPU-001",
-    "description": "Memory: 8 GB - Storage Interface: PCIe 4.0 - Clock Speed: 1.8 GHz - Chipset: G60",
-    "stock": 9,
-    "brand": "Vertex",
-    "type": "GPU",
-    "category": "GPU",
-    "image": "/web/images/products/gpu.svg"
-  },
-  {
-    "name": "Vertex G70 12GB Graphics Card",
-    "price": 499.99,
-    "code": "GPU-002",
-    "description": "Memory: 12 GB - Storage Interface: PCIe 4.0 - Clock Speed: 2.1 GHz - Chipset: G70",
-    "stock": 6,
-    "brand": "Vertex",
-    "type": "GPU",
-    "category": "GPU",
-    "image": "/web/images/products/gpu.svg"
-  },
-  {
-    "name": "Vertex G80 16GB Graphics Card",
-    "price": 849.99,
-    "code": "GPU-003",
-    "description": "Memory: 16 GB - Storage Interface: PCIe 4.0 - Clock Speed: 2.4 GHz - Chipset: G80",
-    "stock": 3,
-    "brand": "Vertex",
-    "type": "GPU",
-    "category": "GPU",
-    "image": "/web/images/products/gpu.svg"
-  },
-  {
-    "name": "Volt Compact 4GB Graphics Card",
-    "price": 149.99,
-    "code": "GPU-004",
-    "description": "Memory: 4 GB - Storage Interface: PCIe 3.0 - Clock Speed: 1.4 GHz - Chipset: C40",
-    "stock": 15,
-    "brand": "Volt",
-    "type": "GPU",
-    "category": "GPU",
-    "image": "/web/images/products/gpu.svg"
-  },
-  {
-    "name": "Nova M2 Gaming Mouse",
+    "name": "Lingbao Jiguanshi Keyboard",
     "price": 39.99,
-    "code": "MS-001",
-    "description": "Tracking Method: Optical - Color: Black - Wireless: No",
-    "stock": 30,
-    "brand": "Nova",
-    "type": "MOUSE",
-    "category": "Mouse",
-    "image": "/web/images/products/mouse.svg"
+    "code": "KB-003",
+    "description": "Backlit: RGB - Color: White - Wireless: No",
+    "stock": 18,
+    "brand": "Lingbao",
+    "type": "KEYBOARD",
+    "category": "Keyboard",
+    "images": [
+      "/web/images/products/lingbao-jiguanshi.jpg"
+    ]
   },
   {
-    "name": "Nova M2 Air Wireless Mouse",
-    "price": 64.99,
-    "code": "MS-002",
-    "description": "Tracking Method: Optical - Color: White - Wireless: Yes",
-    "stock": 20,
-    "brand": "Nova",
-    "type": "MOUSE",
-    "category": "Mouse",
-    "image": "/web/images/products/mouse.svg"
-  },
-  {
-    "name": "Orbit Vertical Mouse",
-    "price": 44.99,
-    "code": "MS-003",
-    "description": "Tracking Method: Laser - Color: Gray - Wireless: Yes",
-    "stock": 14,
-    "brand": "Orbit",
-    "type": "MOUSE",
-    "category": "Mouse",
-    "image": "/web/images/products/mouse.svg"
-  },
-  {
-    "name": "Volt Basic Mouse",
-    "price": 12.99,
-    "code": "MS-004",
-    "description": "Tracking Method: Optical - Color: Black - Wireless: No",
-    "stock": 80,
-    "brand": "Volt",
-    "type": "MOUSE",
-    "category": "Mouse",
-    "image": "/web/images/products/mouse.svg"
-  },
-  {
-    "name": "Orbit View 24 Monitor",
-    "price": 169.99,
-    "code": "MN-001",
-    "description": "Size: 24 in - Resolution: 1920x1080 - Refresh Rate: 75 Hz",
-    "stock": 16,
-    "brand": "Orbit",
-    "type": "MONITOR",
-    "category": "Monitor",
-    "image": "/web/images/products/monitor.svg"
-  },
-  {
-    "name": "Orbit View 27 Gaming Monitor",
-    "price": 299.99,
-    "code": "MN-002",
-    "description": "Size: 27 in - Resolution: 2560x1440 - Refresh Rate: 165 Hz",
-    "stock": 8,
-    "brand": "Orbit",
-    "type": "MONITOR",
-    "category": "Monitor",
-    "image": "/web/images/products/monitor.svg"
-  },
-  {
-    "name": "Quark Q5 6-Core Processor",
-    "price": 189.99,
-    "code": "CPU-001",
-    "description": "Socket: QX4 - Speed: 3.7 GHz",
-    "stock": 20,
-    "brand": "Quark",
-    "type": "PROCESSOR",
-    "category": "Processor",
-    "image": "/web/images/products/processor.svg"
-  },
-  {
-    "name": "Quark Q7 8-Core Processor",
-    "price": 329.99,
-    "code": "CPU-002",
-    "description": "Socket: QX4 - Speed: 4.2 GHz",
-    "stock": 11,
-    "brand": "Quark",
-    "type": "PROCESSOR",
-    "category": "Processor",
-    "image": "/web/images/products/processor.svg"
-  },
-  {
-    "name": "Vertex B40 Motherboard",
-    "price": 119.99,
-    "code": "MB-001",
-    "description": "Chipset: B40 - Memory Slots: 4 - Socket Type: QX4",
-    "stock": 13,
-    "brand": "Vertex",
-    "type": "MOTHERBOARD",
-    "category": "Motherboard",
-    "image": "/web/images/products/motherboard.svg"
-  },
-  {
-    "name": "Vertex X70 WiFi Motherboard",
-    "price": 229.99,
-    "code": "MB-002",
-    "description": "Chipset: X70 - Memory Slots: 4 - Socket Type: QX4",
-    "stock": 7,
-    "brand": "Vertex",
-    "type": "MOTHERBOARD",
-    "category": "Motherboard",
-    "image": "/web/images/products/motherboard.svg"
-  },
-  {
-    "name": "Volt Rush 16GB RAM Kit",
-    "price": 64.99,
-    "code": "RAM-001",
-    "description": "Quantity: 2 - Ram Type: DDR4 - Size: 8 GB",
+    "name": "Logitech Mechanical Keyboard",
+    "price": 59.99,
+    "code": "KB-004",
+    "description": "Color: Black - Wireless: No",
     "stock": 35,
-    "brand": "Volt",
-    "type": "RAM",
-    "category": "RAM",
-    "image": "/web/images/products/ram.svg"
+    "brand": "Logitech",
+    "type": "KEYBOARD",
+    "category": "Keyboard",
+    "images": [
+      "/web/images/products/logitech-mechanical.jpg"
+    ]
   },
   {
-    "name": "Volt Rush 32GB RAM Kit",
-    "price": 119.99,
-    "code": "RAM-002",
-    "description": "Quantity: 2 - Ram Type: DDR4 - Size: 16 GB",
+    "name": "MSI GeForce RTX 3070 Ventus 3X OC",
+    "price": 534.19,
+    "code": "GPU-001",
+    "description": "Memory: 8 GB - Chipset: GeForce RTX 3070 - Color: Black / Silver",
+    "stock": 7,
+    "brand": "MSI",
+    "type": "GPU",
+    "category": "GPU",
+    "images": [
+      "/web/images/products/msi-rtx-3070-ventus.jpg"
+    ]
+  },
+  {
+    "name": "PNY GeForce RTX 5060 Ti 16GB Dual Fan OC",
+    "price": 428.33,
+    "code": "GPU-002",
+    "description": "Memory: 16 GB - Clock Speed: 2691 MHz - Chipset: GeForce RTX 5060 Ti - Color: Black",
+    "stock": 9,
+    "brand": "PNY",
+    "type": "GPU",
+    "category": "GPU",
+    "images": [
+      "/web/images/products/pny-rtx-5060-ti.jpg"
+    ]
+  },
+  {
+    "name": "Logitech G502 Hero",
+    "price": 44.77,
+    "code": "MS-001",
+    "description": "Tracking Method: Optical - Color: Black - Max DPI: 25600 - Wireless: No",
+    "stock": 30,
+    "brand": "Logitech",
+    "type": "MOUSE",
+    "category": "Mouse",
+    "images": [
+      "/web/images/products/logitech-g502-hero.jpg"
+    ]
+  },
+  {
+    "name": "Logitech G502 X Plus",
+    "price": 179.99,
+    "code": "MS-002",
+    "description": "Tracking Method: Optical - Color: White - Max DPI: 25600 - Wireless: Yes",
+    "stock": 14,
+    "brand": "Logitech",
+    "type": "MOUSE",
+    "category": "Mouse",
+    "images": [
+      "/web/images/products/logitech-g502-x-plus.jpg"
+    ]
+  },
+  {
+    "name": "Logitech G305 X Superlight",
+    "price": 99.99,
+    "code": "MS-003",
+    "description": "Tracking Method: Optical - Wireless: Yes",
+    "stock": 20,
+    "brand": "Logitech",
+    "type": "MOUSE",
+    "category": "Mouse",
+    "images": [
+      "/web/images/products/logitech-g305-x-superlight.jpg"
+    ]
+  },
+  {
+    "name": "Logitech G500",
+    "price": 69.99,
+    "code": "MS-004",
+    "description": "Tracking Method: Laser - Color: Black / Silver - Max DPI: 5700 - Wireless: No",
+    "stock": 5,
+    "brand": "Logitech",
+    "type": "MOUSE",
+    "category": "Mouse",
+    "images": [
+      "/web/images/products/logitech-g500.jpg"
+    ]
+  },
+  {
+    "name": "Asus ROG Strix XG32VQR",
+    "price": 399.99,
+    "code": "MN-001",
+    "description": "Size: 32 in - Resolution: 2560x1440 - Refresh Rate: 144 Hz - Panel: VA",
+    "stock": 8,
+    "brand": "Asus",
+    "type": "MONITOR",
+    "category": "Monitor",
+    "images": [
+      "/web/images/products/asus-rog-strix-xg32vqr.jpg"
+    ]
+  },
+  {
+    "name": "Eizo Foris FG2421",
+    "price": 249.99,
+    "code": "MN-002",
+    "description": "Size: 23.5 in - Resolution: 1920x1080",
+    "stock": 6,
+    "brand": "Eizo",
+    "type": "MONITOR",
+    "category": "Monitor",
+    "images": [
+      "/web/images/products/eizo-foris-fg2421.jpg"
+    ]
+  },
+  {
+    "name": "AMD Ryzen 7 5800X",
+    "price": 179.95,
+    "code": "CPU-001",
+    "description": "Cores: 8 - Socket: AM4",
     "stock": 22,
-    "brand": "Volt",
+    "brand": "AMD",
+    "type": "PROCESSOR",
+    "category": "Processor",
+    "images": [
+      "/web/images/products/amd-ryzen-7-5800x.jpg"
+    ]
+  },
+  {
+    "name": "AMD Ryzen 7 PRO 4750G",
+    "price": 199.99,
+    "code": "CPU-002",
+    "description": "Cores: 8 - Socket: AM4",
+    "stock": 10,
+    "brand": "AMD",
+    "type": "PROCESSOR",
+    "category": "Processor",
+    "images": [
+      "/web/images/products/amd-ryzen-7-pro-4750g.jpg"
+    ]
+  },
+  {
+    "name": "AMD Ryzen 5 1600",
+    "price": 115.0,
+    "code": "CPU-003",
+    "description": "Cores: 6 - Speed: 3.2 GHz - Boost: 3.6 GHz - Socket: AM4",
+    "stock": 16,
+    "brand": "AMD",
+    "type": "PROCESSOR",
+    "category": "Processor",
+    "images": [
+      "/web/images/products/amd-ryzen-5-1600.jpg"
+    ]
+  },
+  {
+    "name": "ASRock AB350M Pro4",
+    "price": 89.99,
+    "code": "MB-001",
+    "description": "Socket Type: AM4 - Memory Slots: 4 - Form Factor: Micro ATX",
+    "stock": 13,
+    "brand": "ASRock",
+    "type": "MOTHERBOARD",
+    "category": "Motherboard",
+    "images": [
+      "/web/images/products/asrock-ab350m-pro4.jpg"
+    ]
+  },
+  {
+    "name": "Corsair Vengeance LPX 16 GB",
+    "price": 45.99,
+    "code": "RAM-001",
+    "description": "Quantity: 2 - Size: 8 GB - Ram Type: DDR4 - Color: Black",
+    "stock": 35,
+    "brand": "Corsair",
     "type": "RAM",
     "category": "RAM",
-    "image": "/web/images/products/ram.svg"
+    "images": [
+      "/web/images/products/corsair-vengeance-lpx.jpg"
+    ]
   },
   {
-    "name": "Quark Dash 500GB SSD",
-    "price": 49.99,
+    "name": "Corsair Dominator Platinum DDR4",
+    "price": 129.99,
+    "code": "RAM-002",
+    "description": "Ram Type: DDR4-2666 - Color: Black / Silver",
+    "stock": 11,
+    "brand": "Corsair",
+    "type": "RAM",
+    "category": "RAM",
+    "images": [
+      "/web/images/products/corsair-dominator-platinum.jpg",
+      "/web/images/products/corsair-dominator-platinum-back.jpg"
+    ]
+  },
+  {
+    "name": "Samsung 990 Pro 4 TB",
+    "price": 299.99,
     "code": "SSD-001",
-    "description": "Storage Interface: SATA - Size: 500 GB",
-    "stock": 40,
-    "brand": "Quark",
+    "description": "Size: 4 TB - Type: SSD - Storage Interface: M.2 PCIe 4.0 X4",
+    "stock": 17,
+    "brand": "Samsung",
     "type": "STORAGE",
     "category": "Storage",
-    "image": "/web/images/products/storage.svg"
+    "images": [
+      "/web/images/products/samsung-990-pro.jpg",
+      "/web/images/products/samsung-990-pro-back.jpg"
+    ]
   },
   {
-    "name": "Quark Dash 1TB SSD",
-    "price": 84.99,
+    "name": "Samsung 980 Pro 1 TB",
+    "price": 140.0,
     "code": "SSD-002",
-    "description": "Storage Interface: NVMe - Size: 1 TB",
+    "description": "Size: 1 TB - Type: SSD - Storage Interface: M.2 PCIe 4.0 X4",
     "stock": 28,
-    "brand": "Quark",
+    "brand": "Samsung",
     "type": "STORAGE",
     "category": "Storage",
-    "image": "/web/images/products/storage.svg"
+    "images": [
+      "/web/images/products/samsung-980-pro.jpg"
+    ]
   },
   {
-    "name": "Nova Tower Glass Case",
-    "price": 89.99,
+    "name": "NZXT H500i",
+    "price": 99.99,
     "code": "CS-001",
+    "description": "Side Panel: Tempered Glass - Cabinet Type: ATX Mid Tower",
+    "stock": 9,
+    "brand": "NZXT",
+    "type": "CASE",
+    "category": "Case",
+    "images": [
+      "/web/images/products/nzxt-h500i.jpg"
+    ]
+  },
+  {
+    "name": "Kolink Observatory RGB",
+    "price": 89.99,
+    "code": "CS-002",
     "description": "Side Panel: Tempered Glass - Cabinet Type: Mid Tower - Color: Black",
     "stock": 10,
-    "brand": "Nova",
+    "brand": "Kolink",
     "type": "CASE",
     "category": "Case",
-    "image": "/web/images/products/case.svg"
+    "images": [
+      "/web/images/products/kolink-observatory.jpg"
+    ]
   },
   {
-    "name": "Nova Cube Mini Case",
-    "price": 69.99,
-    "code": "CS-002",
-    "description": "Side Panel: Mesh - Cabinet Type: Mini ITX - Color: White",
-    "stock": 9,
-    "brand": "Nova",
-    "type": "CASE",
-    "category": "Case",
-    "image": "/web/images/products/case.svg"
-  },
-  {
-    "name": "Orbit Breeze 120 Case Fan",
-    "price": 14.99,
-    "code": "CF-001",
-    "description": "RPM: 1200 - Noise Level: 22 dB - Air Flow: 55 CFM",
-    "stock": 70,
-    "brand": "Orbit",
-    "type": "CASE_FAN",
-    "category": "Case Fan",
-    "image": "/web/images/products/case-fan.svg"
-  },
-  {
-    "name": "Orbit Breeze 140 Case Fan",
+    "name": "Noctua NF-P12",
     "price": 19.99,
-    "code": "CF-002",
-    "description": "RPM: 1000 - Noise Level: 20 dB - Air Flow: 72 CFM",
+    "code": "CF-001",
+    "description": "Size: 120 mm - Color: Brown",
     "stock": 45,
-    "brand": "Orbit",
+    "brand": "Noctua",
     "type": "CASE_FAN",
     "category": "Case Fan",
-    "image": "/web/images/products/case-fan.svg"
+    "images": [
+      "/web/images/products/noctua-nf-p12.jpg"
+    ]
   },
   {
-    "name": "Vertex Frost CPU Cooler",
-    "price": 34.99,
+    "name": "Noctua NH-D15",
+    "price": 129.94,
     "code": "CO-001",
-    "description": "RPM: 1600 - Noise Level: 25 dB - Color: Black",
-    "stock": 26,
-    "brand": "Vertex",
-    "type": "CPU_FAN",
-    "category": "Cpu_Fan",
-    "image": "/web/images/products/cpu-fan.svg"
-  },
-  {
-    "name": "Vertex Frost Duo CPU Cooler",
-    "price": 59.99,
-    "code": "CO-002",
-    "description": "RPM: 1500 - Noise Level: 24 dB - Color: White",
+    "description": "Fans: 2 - Color: Brown / Silver",
     "stock": 12,
-    "brand": "Vertex",
+    "brand": "Noctua",
     "type": "CPU_FAN",
     "category": "Cpu_Fan",
-    "image": "/web/images/products/cpu-fan.svg"
+    "images": [
+      "/web/images/products/noctua-nh-d15.jpg",
+      "/web/images/products/noctua-nh-d15-black-fans.jpg"
+    ]
   },
   {
-    "name": "Volt Core 550W Power Supply",
-    "price": 59.99,
+    "name": "Enhance ENP-5140GH Power Supply",
+    "price": 69.99,
     "code": "PS-001",
-    "description": "Power: 550 W - Efficiency: 80 Plus Bronze - Color: Black",
-    "stock": 25,
-    "brand": "Volt",
+    "description": "Efficiency: 80 Plus - Color: Black",
+    "stock": 14,
+    "brand": "Enhance",
     "type": "POWER_SUPPLY",
     "category": "Power Supply",
-    "image": "/web/images/products/power-supply.svg"
+    "images": [
+      "/web/images/products/enhance-enp-5140gh.jpg"
+    ]
   },
   {
-    "name": "Volt Core 750W Power Supply",
-    "price": 99.99,
+    "name": "Enhance ENP-7025B Power Supply",
+    "price": 59.99,
     "code": "PS-002",
-    "description": "Power: 750 W - Efficiency: 80 Plus Gold - Color: Black",
-    "stock": 14,
-    "brand": "Volt",
+    "description": "Efficiency: 80 Plus - Color: Silver",
+    "stock": 8,
+    "brand": "Enhance",
     "type": "POWER_SUPPLY",
     "category": "Power Supply",
-    "image": "/web/images/products/power-supply.svg"
+    "images": [
+      "/web/images/products/enhance-enp-7025b.jpg"
+    ]
   }
 ]

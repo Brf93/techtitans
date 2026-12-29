@@ -30,7 +30,7 @@ En Windows: `gradlew.bat bootRun`.
 
 Después abrir `http://localhost:8080/web/index.html`.
 
-Arranca con un catálogo de 30 productos de ejemplo, con marcas inventadas. Salen de `src/main/resources/data/products.json`.
+Arranca con un catálogo de 26 productos, que se carga desde `src/main/resources/data/products.json`. El stock es de ejemplo y los precios son orientativos: parte sale de [PC Part Dataset](https://github.com/docyx/pc-part-dataset) (licencia MIT). Las fotos son de Wikimedia Commons, con [autores y licencias acá](src/main/resources/static/web/images/products/CREDITS.md).
 
 ## Estado
 
