@@ -18,6 +18,18 @@ El checkout, el pago y el comprobante en PDF. El pago se conectaba con mi [HomeB
 
 Java 11, Spring Boot 2.7, Spring Security, JPA, H2, Vue, HTML y CSS.
 
+## Cómo levantarlo
+
+Con Java 11:
+
+```bash
+./gradlew bootRun
+```
+
+Después abrir `http://localhost:8080/web/index.html`.
+
+Arranca con un catálogo de 30 productos de ejemplo, con marcas inventadas. Salen de `src/main/resources/data/products.json`.
+
 ## Estado
 
 Proyecto terminado, sin mantenimiento. El pago no se puede completar hoy, porque el HomeBanking ya no está publicado.
