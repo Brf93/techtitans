@@ -23,8 +23,10 @@ Java 11, Spring Boot 2.7, Spring Security, JPA, H2, Vue, HTML y CSS.
 Con Java 11:
 
 ```bash
-./gradlew bootRun
+sh gradlew bootRun
 ```
+
+En Windows: `gradlew.bat bootRun`.
 
 Después abrir `http://localhost:8080/web/index.html`.
 
