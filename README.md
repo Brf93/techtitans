@@ -12,7 +12,7 @@ Tienda online de componentes de PC. La hicimos entre cuatro personas, en enero y
 
 ## Mi parte
 
-El checkout, el pago y el comprobante en PDF. El pago se conectaba con mi [HomeBanking](https://github.com/Brf93/homeBankingJava), que validaba la tarjeta y registraba el débito.
+El checkout, el pago y el comprobante en PDF. El pago se conecta con mi [HomeBanking](https://github.com/Brf93/homeBankingJava), que valida la tarjeta y registra el débito.
 
 ## Tecnologías
 
@@ -34,4 +34,4 @@ Arranca con un catálogo de 26 productos, que se carga desde `src/main/resources
 
 ## Estado
 
-Proyecto terminado, sin mantenimiento. El pago no se puede completar hoy, porque el HomeBanking ya no está publicado.
+Proyecto terminado, sin mantenimiento. Está en línea en [techtitans.rcoleman.tech](https://techtitans.rcoleman.tech/). El pago se cobra en el [HomeBanking](https://homebanking.rcoleman.tech/), con una tarjeta creada ahí.

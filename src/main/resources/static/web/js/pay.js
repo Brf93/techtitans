@@ -101,7 +101,7 @@ const pay = createApp({
             if(this.cardNumber.number == ''){
                 alert("Card number empty")
             }else{
-                axios.post('https://homebankingmbb.up.railway.app/api/pay',{
+                axios.post('https://homebanking.rcoleman.tech/api/pay',{
                     "amount" : this.clientOrderAmountStorage,
                     "cvv" : this.cardCvv,
                     "cardNumber" : this.cardNumberFormatted,
